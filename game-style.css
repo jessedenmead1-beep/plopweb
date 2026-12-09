@@ -1,0 +1,17 @@
+
+*{box-sizing:border-box}body{margin:0;background:#050714;color:#eafaff;font-family:Arial,sans-serif;overflow:hidden}
+body:before{content:"";position:fixed;inset:0;background:radial-gradient(ellipse at 50% 20%,#17245b 0%,#080b20 55%,#03040b 100%);z-index:-2}
+header{height:70px;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #1e3768;background:#080c20cc}
+.logo{font-weight:900;letter-spacing:4px;color:#55f7ff;text-shadow:0 0 15px #00d9ff;font-size:22px}
+header a{color:#9efaff;text-decoration:none;border:1px solid #35dfff;padding:9px 13px;border-radius:8px}
+main{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:18px;padding:18px;max-width:1300px;margin:auto}
+.gamewrap{position:relative;border:1px solid #2b65a2;border-radius:14px;overflow:hidden;box-shadow:0 0 30px #00b8ff22;background:#05091a}
+canvas{display:block;width:100%;height:auto;max-height:calc(100vh - 130px);aspect-ratio:16/10;background:#060a20}
+aside{border:1px solid #244a7c;border-radius:14px;background:#0a1027;padding:18px;display:flex;flex-direction:column;gap:14px}
+h1{font-size:21px;margin:0;color:#64f8ff;letter-spacing:2px}p{line-height:1.5;color:#afc6e9;margin:0}
+.stat{background:#111c3c;padding:11px;border-radius:8px;border:1px solid #203c70;display:flex;justify-content:space-between}
+.stat b{color:#71faff}
+button{background:linear-gradient(120deg,#0876a8,#5a2bb4);border:1px solid #58eaff;color:white;padding:12px;border-radius:9px;font-weight:bold;cursor:pointer}
+button:hover{filter:brightness(1.25)}.help{font-size:13px;color:#9bb6dc}.overlay{position:absolute;inset:0;background:#030716d9;display:flex;align-items:center;justify-content:center;text-align:center;padding:25px}
+.overlaybox{max-width:460px}.overlay h2{font-size:32px;color:#62f7ff;text-shadow:0 0 20px #00cfff}.overlay p{margin:12px 0 20px}
+@media(max-width:800px){main{grid-template-columns:1fr;padding:10px}aside{display:grid;grid-template-columns:1fr 1fr}aside h1,aside p,.help,button{grid-column:span 2}canvas{max-height:55vh}}
